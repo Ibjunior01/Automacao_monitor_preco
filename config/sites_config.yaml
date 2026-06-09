@@ -1,0 +1,43 @@
+# config/sites_config.yaml
+sites:
+  # ── Lojas diretas ─────────────────────────────────────
+  - name: "Amazon BR - Shampoo Doctor"
+    url: "https://www.amazon.com.br/Doctar-Plus-Anti-Caspa-240ml/dp/B09CZZWKZL"
+    price_selector: ".a-price-whole"
+    currency: "BRL"
+    active: true
+
+  - name: "Mercado Livre - Shampoo Doctor"
+    url: "https://www.mercadolivre.com.br/shampoo-anticaspa-dermatologico-darrow-intensivo-doctar-plus-240ml/p/MLB19506184"
+    price_selector: ".andes-money-amount__fraction"
+    currency: "BRL"
+    active: true
+
+  - name: "Drogasil - Shampoo Doctar Plus"
+    url: "https://www.drogasil.com.br/darrow-shampoo-doctar-plus-240ml.html?origin=search"
+    price_selector: "span.price-pdp-content"
+    currency: "BRL"
+    active: true
+
+  - name: "Pague Menos - Shampoo Doctar Plus"
+    url: "https://www.paguemenos.com.br/doctar-plus-shampoo-anticaspa-intensivo-240ml/p"
+    price_selector: "div.paguemenos-pdp-custom-components-0-x-selling-price"
+    currency: "BRL"
+    active: true
+
+  # ── Agregadores ───────────────────────────────────────
+  - name: "Buscapé - JBL Reflect Aero"
+    url: "https://www.buscape.com.br/fone-de-ouvido-e-headset/fone-de-ouvido-bluetooth-com-microfone-jbl-reflect-aero-tws-gerenciamento-de-chamadas?_lc=88&searchterm=jbl%20reflect%20aero"
+    price_selector: "span.OfferPrice_InCash__bZeDx"
+    currency: "BRL"
+    active: true
+    aggregator: true
+    scroll: true
+
+  - name: "Zoom - JBL Reflect Aero"
+    url: "https://www.zoom.com.br/fone-de-ouvido-e-headset/fone-de-ouvido-bluetooth-com-microfone-jbl-reflect-aero-tws-gerenciamento-de-chamadas?_lc=88&searchterm=JBL%20Reflect%20Aero%20TWS"
+    price_selector: "span.OfferPrice_InCash__bZeDx"
+    currency: "BRL"
+    active: true
+    aggregator: true
+    scroll: true

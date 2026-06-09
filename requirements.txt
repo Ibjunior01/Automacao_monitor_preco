@@ -1,0 +1,22 @@
+# Scraping
+selenium==4.21.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.3
+lxml==5.2.2
+
+# Banco de dados
+sqlalchemy==2.0.30
+
+# Configuração
+python-dotenv==1.0.1
+pyyaml==6.0.1
+
+# Dashboard (Fase 4)
+streamlit==1.35.0
+plotly==5.22.0
+
+# Relatório PDF (Fase 4)
+reportlab==4.2.0
+
+# Requisições HTTP (alternativa leve ao Selenium para sites sem JS)
+requests==2.32.3

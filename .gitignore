@@ -1,0 +1,29 @@
+# Credenciais — NUNCA subir
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Banco de dados
+database/prices.db
+*.db
+
+# Logs e relatórios gerados
+logs/
+reports/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Arquivos de teste e diagnóstico
+debug_buscape.html
+testar_*.py
+diagnostico_*.py
